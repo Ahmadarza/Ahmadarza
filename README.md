@@ -1,16 +1,26 @@
-## Hi there 👋
+<p align="center">
+  <picture>
+    <source media="(max-width: 600px)" srcset="./assets/galaxy-mobile.gif" />
+    <img src="./assets/galaxy.gif" width="100%" alt="Ahmad Arza — Data Analytics &amp; Web Development. A pixel spaceship fires lasers above a neon mountain range." />
+  </picture>
+</p>
 
-<!--
-**Ahmadarza/Ahmadarza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Hi, I'm Arza! 👋</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  I study at <strong>Institut Teknologi PLN</strong> in Indonesia.<br />
+  I build data pipelines and dashboards to explore hiring and trade trends.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <img src="./assets/python.svg" width="92" alt="Python" />
+  <img src="./assets/sql.svg" width="92" alt="SQL" />
+  <img src="./assets/excel.svg" width="92" alt="Microsoft Excel" />
+  <img src="./assets/airflow.svg" width="92" alt="Apache Airflow" />
+  <img src="./assets/html.svg" width="92" alt="HTML5" />
+  <img src="./assets/css.svg" width="92" alt="CSS3" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/Ahmadarza?tab=repositories"><img src="./assets/repositories.gif" width="100%" alt="View Ahmadarza's repositories" /></a>
+</p>
