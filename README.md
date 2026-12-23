@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/a-moment-away.gif" width="100%" alt="A quiet moment under a tree, watching Earth above a moonlit meadow." />
+  <img src="./assets/last-train-home.gif" width="100%" alt="A passenger with headphones and a sleeping cat wait at a rainy station as a train passes." />
 </p>
 
 <img align="right" src="https://github.com/Ahmadarza.png?size=128" width="64" height="64" alt="Ahmad Arza" />
