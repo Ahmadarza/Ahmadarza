@@ -1,7 +1,10 @@
 <p align="center">
   <picture>
     <source media="(max-width: 600px)" srcset="./assets/galaxy-mobile.gif" />
-    <img src="./assets/galaxy.gif" width="100%" alt="Ahmad Arza — Data Analytics &amp; Web Development. A pixel spaceship fires lasers above a neon mountain range." />
+    <img src="./assets/galaxy.gif"
+         width="300"
+         height="132"
+         alt="Ahmad Arza — Data Analytics &amp; Web Development." />
   </picture>
 </p>
 
